@@ -1,7 +1,7 @@
 #define ROW_SIZE 9
-#define COL_SIZE ROW_SIZE
+#define COL_SIZE ROW_SIZE  // The column size is equivalent to the row size
 #define NUM_OF_SUBGRIDS ROW_SIZE
-#define NUM_OF_THREADS (ROW_SIZE+COL_SIZE+NUM_OF_SUBGRIDS)
+#define NUM_OF_THREADS (ROW_SIZE+COL_SIZE+NUM_OF_SUBGRIDS)  // 27
 
 /**
  * Defines the structure that will hold the parameter data
